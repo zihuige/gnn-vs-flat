@@ -35,7 +35,6 @@ gnn_vs_flat/     data loading, feature construction, models, training, the exper
 scripts/         figures for the write-up
 results/         summary.csv and per-cell test predictions of the reported runs
 docs/            the write-up (GitHub Pages) and its images
-tests/           smoke tests
 ```
 
 | file | role |
@@ -54,7 +53,6 @@ tests/           smoke tests
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-python -m unittest discover -s tests -v        # quick checks
 python -m gnn_vs_flat.study                    # the full experiment (about 40 minutes on 6 cores)
 python -m gnn_vs_flat.study --help             # options and model names
 python scripts/plot_results.py                 # charts from results/summary.csv
