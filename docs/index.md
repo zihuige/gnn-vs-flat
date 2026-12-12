@@ -1,9 +1,8 @@
 ---
 layout: default
 title: "Graph models vs flat features: an experiment log"
+description: "All data is synthetic and does not represent any real network"
 ---
-
-# Graph models vs flat features: an experiment log
 
 Zihui Ge ([@zihuige](https://github.com/zihuige)) · December 11, 2026
 
