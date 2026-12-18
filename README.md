@@ -1,5 +1,7 @@
 # Graph models vs flat features
 
+![visitors](https://api.visitorbadge.io/api/visitors?path=github.com%2Fzihuige%2Fgnn-vs-flat&label=visitors&countColor=%23263759)
+
 When a prediction for a node depends only on that node and its immediate neighbors, do you need a
 graph neural network, or does a flat feature table with XGBoost do the job? This repository compares
 the two on a **synthetic** cellular-network dataset: for each cell, predict whether changing an
